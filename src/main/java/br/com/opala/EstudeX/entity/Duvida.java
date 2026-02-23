@@ -18,15 +18,15 @@ public class Duvida
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     @Column(name = "idDuvida")
     private Integer id;
-    @Column(name = "conteudo")
-    private String conteudo;
-    @Column(name = "titulo")
+    @Column(name = "idConteudo")
+    private Integer conteudo;
+    @Column(name = "Titulo")
     private String titulo;
-    @Column(name = "descricao")
+    @Column(name = "Descricao")
     private String descricao;
-    @Column(name = "momento")
+    @Column(name = "Momento")
     private LocalDateTime momento;
-    @Column(name = "statusDuvida")
+    @Column(name = "StatusDuvida")
     private String statusDuvida;
 
     @ManyToOne

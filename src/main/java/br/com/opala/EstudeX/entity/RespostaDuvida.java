@@ -1,4 +1,4 @@
-package br.com.opala.EstudeX.entity;
+/*package br.com.opala.EstudeX.entity;
 
 
 import jakarta.persistence.*;
@@ -30,3 +30,4 @@ public class RespostaDuvida
     @JoinColumn(name = "idDuvida")
     private Duvida duvida;
 }
+*/

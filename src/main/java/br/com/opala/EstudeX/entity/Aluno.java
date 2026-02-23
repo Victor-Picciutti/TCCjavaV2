@@ -1,4 +1,4 @@
-package br.com.opala.EstudeX.entity;
+/*package br.com.opala.EstudeX.entity;
 
 import br.com.opala.EstudeX.enums.TipoUtilizadorEnum;
 import jakarta.persistence.*;
@@ -29,3 +29,4 @@ public class Aluno
     @Column(name = "serie")
     private String serie;
 }
+*/
