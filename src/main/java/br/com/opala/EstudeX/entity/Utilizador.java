@@ -28,7 +28,7 @@ public class Utilizador
     private String senha;
 
 
-    @ManyToOne//(fetch = FetchType.EAGER)
+    @ManyToOne
     @JoinColumn(name = "idTipoUtilizador")
     private TipoUtilizador tipoUtilizador;
 }

@@ -1,4 +1,4 @@
-/*package br.com.opala.EstudeX.controller;
+package br.com.opala.EstudeX.controller;
 
 import br.com.opala.EstudeX.entity.Aluno;
 import br.com.opala.EstudeX.repository.AlunoRepository;
@@ -56,4 +56,3 @@ public class AlunoController
         }
     }
 }
-*/
