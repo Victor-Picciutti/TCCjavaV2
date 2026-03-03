@@ -18,7 +18,7 @@ public class AlunoController
     @GetMapping
     public List<Aluno> listar()
     {
-        return repository.findAll();
+        return repository.findAllAlunos();
     }
 
     @GetMapping("/{id}")

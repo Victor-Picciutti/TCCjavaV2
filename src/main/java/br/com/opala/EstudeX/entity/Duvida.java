@@ -18,8 +18,6 @@ public class Duvida
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     @Column(name = "idDuvida")
     private Integer id;
-    @Column(name = "idConteudo")
-    private Integer conteudo;
     @Column(name = "Titulo")
     private String titulo;
     @Column(name = "Descricao")
@@ -32,4 +30,9 @@ public class Duvida
     @ManyToOne
     @JoinColumn(name = "idUtilizador")
     private Utilizador utilizador;
+
+    @OneToOne
+    @JoinColumn(name = "idConteudo")
+    private Conteudo conteudo;
+
 }

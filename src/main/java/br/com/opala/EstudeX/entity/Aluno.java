@@ -18,4 +18,5 @@ public class Aluno extends Utilizador
     @ManyToOne
     @JoinColumn(name = "idSerie")
     private Serie serie;
+
 }

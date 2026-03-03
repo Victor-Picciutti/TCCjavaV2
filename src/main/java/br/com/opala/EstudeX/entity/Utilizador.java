@@ -8,6 +8,7 @@ import lombok.Setter;
 @Setter
 @Entity
 @Table(name = "TBL_UTILIZADOR")
+@Inheritance(strategy = InheritanceType.JOINED)
 public class Utilizador
 {
     @Id
@@ -18,7 +19,7 @@ public class Utilizador
     private String Nome;
     @Column(name = "Cpf", columnDefinition = "CHAR(14)")
     private String cpf;
-    @Column(name = "Uf", length = 2, columnDefinition = "CHAR(2)")
+    @Column(name = "UF", length = 2, columnDefinition = "CHAR(2)")
     private String uf;
     @Column(name = "Cidade")
     private String cidade;

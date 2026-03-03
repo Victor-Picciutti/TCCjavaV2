@@ -1,7 +1,8 @@
-/*package br.com.opala.EstudeX.controller;
+package br.com.opala.EstudeX.controller;
 
 
 //import br.com.opala.EstudeX.entity.RespostaDuvida;
+import br.com.opala.EstudeX.entity.RespostaDuvida;
 import br.com.opala.EstudeX.repository.RespostaDuvidaRepository;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.web.bind.annotation.*;
@@ -16,13 +17,12 @@ public class RespostaDuvidaController
     @Autowired
     private RespostaDuvidaRepository repository;
 
-   /* @GetMapping
+    @GetMapping
     public List<RespostaDuvida> listar()
     {
         return repository.findAll();
     }
-    /*
-    /*
+
     @GetMapping("/{id}")
     public Optional<RespostaDuvida> buscarPorId(@PathVariable("id") Integer id)
     {
@@ -57,4 +57,4 @@ public class RespostaDuvidaController
         }
     }
 }
-*/
+

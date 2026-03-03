@@ -1,4 +1,4 @@
-/*package br.com.opala.EstudeX.entity;
+package br.com.opala.EstudeX.entity;
 
 
 import jakarta.persistence.*;
@@ -15,9 +15,9 @@ public class RespostaDuvida
 {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    @Column(name = "idRespostaDuvida")
+    @Column(name = "idDuvida")
     private Integer id;
-    @Column(name = "momento")
+    @Column(name = "Momento")
     private LocalDateTime momento;
     @Column(name = "ConteudoResposta")
     private String ConteudoResposta;
@@ -26,8 +26,4 @@ public class RespostaDuvida
     @JoinColumn(name = "idUtilizador")
     private Utilizador utilizador;
 
-    @ManyToOne
-    @JoinColumn(name = "idDuvida")
-    private Duvida duvida;
 }
-*/
